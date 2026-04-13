@@ -1,0 +1,23 @@
+{
+  "name": "packjson.json",
+  "version": "1.0.0",
+  "description": "Student: Sofia Angela Suarez  \r Course Name: Web Frontend Development II  \r Course Code: WDD 330  \r Instructor: Gary James  \r College: BYU Pathway Worldwide",
+  "homepage": "https://github.com/SofiaAS784/wdd330-final-project#readme",
+  "bugs": {
+    "url": "https://github.com/SofiaAS784/wdd330-final-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SofiaAS784/wdd330-final-project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

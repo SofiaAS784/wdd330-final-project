@@ -1,0 +1,62 @@
+@media only screen and (min-width: 38rem) {
+
+    :root {
+        --primary-color: #FECD0E;
+        --secondary-color: #2A9D8F;
+        --background-color: #EFF1F3;
+        --font-color: #223843;
+        --additional-color: #7C616C;
+        --heading-font: "Ovo", serif;
+        --text-font: "Mulish", sans-serif;
+    }
+
+    main {
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+
+    header {
+        grid-template-columns: 1fr 1.5fr;
+        padding: .7rem 160px;
+    }
+
+    footer {
+        padding: 1rem 125px;
+    }
+    
+
+    /* Class Selectors */
+    /* HEADER */
+
+    .hamburger {
+        display: none;
+    }
+
+    .search input {
+        width: 300px;
+    }
+
+    .navigation {
+        display: block;
+        border-bottom: 1px solid #ddd;
+        padding: 0 112px;
+        background-color: var(--primary-color);
+    }
+
+    .navigation ul {
+        margin-top: 98px;
+        flex-direction: row;
+    }
+
+    .navigation a {
+        border: none;
+        padding: .5rem 1rem;
+        font-size: large;
+    }
+
+    /* HOME PAGE */
+
+    .hero img {
+        width: 100%;
+    }
+}
